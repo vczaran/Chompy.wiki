@@ -1,1 +1,1 @@
-Welcome to the Chompy wiki!
+MVP List to go here!
