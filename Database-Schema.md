@@ -32,6 +32,9 @@
 | `created_at`     | datetime  | not null              |
 | `created_at`     | datetime  | not null              |
 
+* `has_many reviews`
+* `has_many ratings`
+
 
 ## `reviews`
 
