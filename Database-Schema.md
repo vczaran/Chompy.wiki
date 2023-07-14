@@ -18,7 +18,19 @@
 
 ## `products`
 
-
+| column name      | data type | details               |
+|------------------|-----------|-----------------------|
+| `id`             | bigint    | not null, primary key |
+| `name`           | string    | not null              |
+| `category`       | string    | not null              |
+| `price`          | integer   | not null              |
+| `rating`         | integer   | not null              |
+| `details`        | string    | not null              |
+| `flavor_options` | string    |                       |
+| `size_options`   | string    |                       |
+| `color_options`  | string    |                       |
+| `created_at`     | datetime  | not null              |
+| `created_at`     | datetime  | not null              |
 
 
 ## `reviews`
