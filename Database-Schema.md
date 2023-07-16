@@ -15,6 +15,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 * `has_many reviews`
+* `has_one cart`
 
 ## `products`
 
@@ -34,6 +35,19 @@
 
 * `has_many reviews`
 * `has_many ratings`
+
+## carts
+
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| `id`         | bigint    | not null, primary key |
+| `user_id`    | integer   | not null, indexed     |
+| `items`      | string    |                       |
+| `total_cost` | integer   |                       |
+| `created_at` | datetime  | not null              |
+| `created_at` | datetime  | not null              |
+
+* `belongs_to user`
 
 
 ## `reviews`
