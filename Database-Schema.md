@@ -24,8 +24,8 @@
 | `id`             | bigint    | not null, primary key |
 | `name`           | string    | not null              |
 | `category`       | string    | not null              |
-| `price`          | integer   | not null              |
-| `rating`         | integer   | not null              |
+| `price`          | float     | not null              |
+| `rating`         | float     | not null              |
 | `details`        | string    | not null              |
 | `flavor_options` | string    |                       |
 | `size_options`   | string    |                       |
