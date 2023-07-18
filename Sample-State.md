@@ -44,9 +44,9 @@
         price: 30,
         rating: 4.6,
         details: "Great dog food!",
-        flavor_options: ["Chicken", "Beef", "Lamb"],
-        size_options: [15, 25, 40],
-        color_options: ""
+        flavorOptions: ["Chicken", "Beef", "Lamb"],
+        sizeOptions: [15, 25, 40],
+        colorOptions: ""
       },
       2: {
         id: 2,
@@ -55,16 +55,16 @@
         price: 27,
         rating: 3.8,
         details: "Great cat food!",
-        flavor_options: ["Chicken", "Tuna"],
-        size_options: [10, 20, 30],
-        color_options: ""
+        flavorOptions: ["Chicken", "Tuna"],
+        sizeOptions: [10, 20, 30],
+        colorOptions: ""
       },
    },
   cart: {
      id: 1,
-     user_id: 1,
+     userId: 1,
      items: ["Mouse cat toy", "Feather toy", "Cat collar", "Cat litter"],
-     total_cost: 35
+     totalCost: 35
    },
   ui: {
     loading: true/false,
