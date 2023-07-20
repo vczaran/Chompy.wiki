@@ -22,12 +22,12 @@
 * `GET /api/products` - returns all products
 * `GET /api/products/:id` - returns a single product and its information
 
-### `carts`
+### `cart_items`
 
-* `GET /api/carts` - returns cart information
-* `POST /api/carts` - add item to cart
-* `PATCH /api/carts/:id` - update cart
-* `DELETE /api/carts/:id` - remove item from cart
+* `GET /api/cart_items` - returns cart information
+* `POST /api/cart_items` - add item to cart
+* `PATCH /api/cart_items/:id` - update cart
+* `DELETE /api/cart_items/:id` - remove item from cart
 
 ### `reviews`
 
