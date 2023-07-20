@@ -60,11 +60,11 @@
         colorOptions: ""
       },
    },
-  cart: {
+  cart_items: {
      id: 1,
      userId: 1,
-     items: ["Mouse cat toy", "Feather toy", "Cat collar", "Cat litter"],
-     totalCost: 35
+     productId: 2,
+     quantity: 3
    },
   ui: {
     loading: true/false,
