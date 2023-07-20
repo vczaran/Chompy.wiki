@@ -36,7 +36,7 @@
 * `has_many reviews`
 * `has_many ratings`
 
-## cart_items
+## `cart_items`
 
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
