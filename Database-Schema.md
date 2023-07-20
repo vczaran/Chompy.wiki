@@ -15,7 +15,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 * `has_many reviews`
-* `has_one cart`
+* `has_many cart_items`
 
 ## `products`
 
@@ -42,8 +42,8 @@
 |--------------|-----------|-----------------------|
 | `id`         | bigint    | not null, primary key |
 | `user_id`    | integer   | not null, indexed, foreign key     |
-| `product_id` | string    |                       |
-| `quantity  ` | integer   |                       |
+| `product_id` | integer   | not null, indexed, foreign key     |
+| `quantity  ` | integer   | not null              |
 | `created_at` | datetime  | not null              |
 | `created_at` | datetime  | not null              |
 
@@ -60,6 +60,7 @@
 | `id`         | bigint    | not null, primary key          |
 | `body`       | string    | not null                       |
 | `author_id`  | integer   | not null, indexed, foreign key |
+| `author_name`| string    | not null
 | `product_id` | integer   | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
 | `created_at` | datetime  | not null                       |
