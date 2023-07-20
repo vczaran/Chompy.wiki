@@ -10,8 +10,8 @@
   * `ProductsIndex`
 * `/products/:productId`
   * `ProductShow`
-* `/cart`
-  * `CartIndex`
+* `/cart_items`
+  * `CartItemsIndex`
 * `/reviews/new`
   * `ReviewForm`
 * `/reviews/:reviewId/edit`
