@@ -36,19 +36,21 @@
 * `has_many reviews`
 * `has_many ratings`
 
-## carts
+## cart_items
 
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
 | `id`         | bigint    | not null, primary key |
 | `user_id`    | integer   | not null, indexed, foreign key     |
-| `items`      | string    |                       |
-| `total_cost` | integer   |                       |
+| `product_id` | string    |                       |
+| `quantity  ` | integer   |                       |
 | `created_at` | datetime  | not null              |
 | `created_at` | datetime  | not null              |
 
 * `user_id` references `users`
+* `product_id` references `products`
 * `belongs_to user`
+* `belongs_to product`
 
 
 ## `reviews`
